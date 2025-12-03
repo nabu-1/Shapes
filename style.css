@@ -1,0 +1,57 @@
+* {
+  padding: 0%;
+  margin: 0%;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+h1 {
+  text-align: center;
+  background-color: rgb(196, 196, 7);
+}
+#main {
+  height: 100%;
+  width: 100%;
+  background-color: rgb(248, 245, 245);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Times New Roman", Times, serif;
+}
+.shapes {
+  height: 200px;
+  width: 200px;
+  /* background-color: rgb(51, 119, 178); */
+  border: 2px solid black;
+  margin: 10px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  /* margin-top: 10px;
+ margin-left: 10px;
+ margin-bottom: 10px; */
+}
+#b3 {
+  background-color: ;
+  border-radius: 50%;
+}
+#b2 {
+  rotate: 45deg;
+}
+#b2 h2 {
+  rotate: -45deg;
+}
+#b1 {
+  margin-bottom: 50px;
+}
+#b1:hover {
+  background-color: red;
+}
+#b2:hover {
+  background-color: rgb(48, 8, 250);
+}
+#b3:hover {
+  background-color: rgb(1, 28, 10);
+}
